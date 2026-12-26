@@ -31,7 +31,8 @@
 - **Cenas** guardam a cor de cada luz e voltam tudo com um toque. Aparecem em grade, com uma faixa de cor por grupo, o nome inteiro e o número do atalho.
 - **Playlists** tocam cenas em sequência ou embaralhadas, com tempo de cena e de transição. Cada cena pode ter tempos específicos, e a ordem se muda com ↑ ↓. Tocar numa playlist já começa a tocar.
 - **TAP**: toque no ritmo da música e a playlist passa a trocar de cena a cada 1, 2, 4, 8 ou 16 batidas. O ✕ volta aos tempos da playlist.
-- **Branco do show**: um branco ajustado para o show de hoje, no topo da tela. Ajuste pela temperatura ou, em RGBCW, misturando os 5 LEDs para um branco mais azulado, mais avermelhado ou até bem colorido. As cenas que usam "Branco do show" mudam todas juntas quando você ajusta a temperatura ou a potência, até a que está tocando. Com o código de sincronização, ele muda junto em todos os aparelhos.
+- **Show de hoje**: o botão no topo com os ajustes do dia. Além do Branco do show, tem **Fundo suave** e **Fundo forte**, duas potências que as cenas usam no fundo. Mudou ali, mudam todas as cenas ligadas, até a que está tocando. As cenas antigas podem ser ligadas de uma vez, com a lista para conferir antes.
+- **Branco do show**: um branco ajustado para o show de hoje, dentro do botão Show de hoje. Ajuste pela temperatura ou, em RGBCW, misturando os 5 LEDs para um branco mais azulado, mais avermelhado ou até bem colorido. As cenas que usam "Branco do show" mudam todas juntas quando você ajusta a temperatura ou a potência, até a que está tocando. Com o código de sincronização, ele muda junto em todos os aparelhos.
 
 ### Durante o show
 
@@ -59,8 +60,8 @@
 
 ### Compartilhar
 
-- **☁ Sincronizar**: quem usa o mesmo código em outro aparelho vê as mesmas cenas, playlists, cores, nomes das luzes, grupos e Branco do show. As mudanças chegam aos outros aparelhos em instantes.
-- **Kit do iluminador**: em ⚙, um botão carrega 20 cenas e 4 playlists prontas (entrada, balada, rock, pop, fala entre músicas, fim de música), com a frente no Branco do show. A demonstração já começa com elas.
+- **☁ Sincronizar**: quem usa o mesmo código em outro aparelho vê as mesmas cenas, playlists, cores, nomes das luzes, grupos e os ajustes do Show de hoje. As mudanças chegam aos outros aparelhos em instantes.
+- **Kit do iluminador**: em ⚙, um botão carrega 20 cenas e 4 playlists prontas (entrada, balada, rock, pop, fala entre músicas, fim de música), com a frente no Branco do show e o fundo em Fundo suave ou forte. A demonstração já começa com elas.
 - **Arquivo**: em ⚙, exporte as cenas, playlists, cores e grupos para um arquivo, ou importe de outro aparelho, juntando com as atuais ou substituindo tudo.
 
 ## Como usar

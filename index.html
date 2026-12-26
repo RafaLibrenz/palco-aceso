@@ -20,7 +20,7 @@ h1{font-weight:800;font-size:19px;letter-spacing:-.02em;margin:0;display:flex;al
 #ver{font:500 11px Figtree,system-ui,sans-serif;color:var(--tx3);align-self:flex-end;padding-bottom:2px;white-space:nowrap}
 #modo{display:flex;background:var(--s1);border:1px solid var(--ln);border-radius:10px;padding:3px;gap:2px}
 #modo button{border:0;min-height:32px;background:transparent;color:var(--tx2);border-radius:7px;padding:0 12px}#modo [aria-pressed=true]{background:var(--s3);color:var(--tx)}
-#bsw{display:flex;align-items:center;gap:8px;background:var(--s1);padding:0 12px 0 8px;min-height:40px}#bsw small{color:var(--tx2);font-weight:500;font-size:12.5px}#bsw b{font-variant-numeric:tabular-nums}
+#bsw{display:flex;align-items:center;gap:8px;background:var(--s1);padding:0 12px 0 8px;min-height:40px}#bsw small{color:var(--tx2);font-weight:500;font-size:12.5px;font-variant-numeric:tabular-nums}#bsw b{white-space:nowrap}
 #bsq{width:20px;height:20px;border-radius:6px;border:1px solid #fff5;flex:none}
 .sp{flex:1}
 #eng{width:42px;padding:0;font-size:19px}
@@ -147,7 +147,7 @@ dialog input.larga,dialog select.larga{width:62%;text-align:left;height:38px;fon
 #cfg p{font-size:13px;color:#c9ccd3;margin:6px 0}
 #info dl{margin:10px 0 0;display:grid;grid-template-columns:auto 1fr;gap:5px 12px;font-size:13.5px}#info dt{color:#a9adb7}#info dd{margin:0;overflow-wrap:anywhere}#info code{color:#ffe2a8;font-size:12.5px}
 #sincd form{display:flex;gap:6px}#sincd form input{flex:1;min-width:0;height:40px;font:600 15px system-ui;padding:0 10px;border:1px solid #4a5060;border-radius:9px;background:#0c0d10;color:#fff}#sincd [hidden]{display:none}#ne{font-size:13px;color:#c9ccd3}
-.luzc{display:flex;align-items:center;gap:8px;padding:5px 0;border-bottom:1px solid #262932;font-size:13.5px}.luzc b{flex:1 1 130px;min-width:0}.luzc select{flex:0 1 170px;min-width:0;height:34px}.luzc input{flex:1 1 110px;width:auto}.luzc .pc2{flex:0 0 50px;font-variant-numeric:tabular-nums}.luzc i{width:18px;height:18px;border-radius:50%;border:1px solid #fff8;flex:none}.luzc span{color:#c9ccd3}
+.luzc{display:flex;align-items:center;gap:8px;padding:5px 0;border-bottom:1px solid #262932;font-size:13.5px}.luzc b{flex:1 1 130px;min-width:0}.luzc select{flex:0 1 170px;min-width:0;height:34px}.luzc input{flex:1 1 110px;width:auto}.luzc .pc2{flex:0 0 50px;font-variant-numeric:tabular-nums}.luzc i{width:18px;height:18px;border-radius:50%;border:1px solid #fff8;flex:none}.luzc span{color:#c9ccd3}.luzc .sfu{flex:0 1 196px}.luzc .sfu[hidden]{display:none}.luzc :disabled{opacity:.6}
 .marca{display:flex;flex-wrap:wrap;gap:6px}.marca label{display:flex;align-items:center;gap:6px;padding:6px 10px;border-radius:9px;background:#22252d;font-size:13.5px;cursor:pointer}.marca input{width:18px;height:18px;accent-color:#ffc85c}
 .grade{display:grid;grid-template-columns:auto 1fr auto auto 64px 64px;gap:4px 8px;align-items:center;font-size:13.5px}.grade .cab{font-size:12px;color:#a9adb7}.grade input[type=number]{width:72px;height:32px;font:600 14px system-ui;text-align:right;padding:0 6px;border:1px solid #4a5060;border-radius:7px;background:#0c0d10;color:#fff}.grade input[type=checkbox]{width:18px;height:18px;accent-color:#ffc85c}
 .grade input:disabled{opacity:.35}.grade .fora{color:#8a8f9a}.grade .mv{display:flex;gap:3px}.grade .mv button{width:30px;min-height:30px;padding:0;font-size:14px}.grade .mv button:disabled{opacity:.25}.grade .esp{font-size:12.5px;white-space:nowrap;display:flex;align-items:center;gap:5px;cursor:pointer}.grade .esp:has(input:disabled){opacity:.35;cursor:default}
@@ -156,7 +156,10 @@ dialog input.larga,dialog select.larga{width:62%;text-align:left;height:38px;fon
 #dcek{flex:0 1 62%;min-width:0;width:62%}
 @media(max-width:560px){.luzc{flex-wrap:wrap}.luzc b:not(.pc2){flex:1 1 30%}.luzc select{flex:1 1 45%}.luzc input{flex:1 1 70%}}
 @media(max-width:1100px){body.show #esq,body.show #dir{display:contents}body.show #cmd,body.show #aj{order:0}body.show #cen{order:1}body.show #pb,body.show #plsec{order:2}body.show #efe{order:3}#ctl{grid-template-columns:minmax(0,1fr)}#esq{grid-template-columns:minmax(0,1fr)}#g{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}}
-@media(max-width:620px){#bsw small span{display:none}#ver{display:none}}
+@media(max-width:620px){#ver{display:none}}
+/* potência do fundo do show de hoje: no pop-up, no Ajuste fino e no editor de cena */
+.fdl{display:flex;gap:6px;margin-top:6px}.fdl button{flex:1;min-width:0;min-height:36px;padding:0 6px;font-size:13px;white-space:nowrap}.fdl b{font-variant-numeric:tabular-nums;opacity:.75;margin-left:3px}.fdl [aria-pressed=true]{background:var(--ac2);border-color:var(--ac);color:var(--ac)}body.simples .fdl{display:none}
+.lfu{display:flex;align-items:center;gap:8px;padding:5px 0;border-bottom:1px solid #262932;font-size:13.5px}.lfu span{flex:1;min-width:0}.lfu select{flex:0 0 146px;height:36px}.lfu.muda select{border-color:var(--ac);color:var(--ac)}#dbs h3{margin:14px 0 4px}#dbs .bt.fixo button{padding:0 10px}
 @media(max-width:520px){body{--py:8px;--px:8px}h1{font-size:16px;gap:6px}h1 img{width:26px;height:26px}#g{grid-template-columns:1fr}#am .gp{grid-template-columns:repeat(4,minmax(0,1fr))}#ce{grid-template-columns:repeat(2,minmax(0,1fr))}#acoes button{min-height:52px;font-size:14px;letter-spacing:0;padding:0 4px}#am button{white-space:normal;line-height:1.1;font-size:12px}body.show #g{grid-template-columns:repeat(2,minmax(0,1fr))}body.show #ce .ap{min-height:78px}body.show #ce .pv{height:30px}body.show #ce .tt{font-size:13.5px;padding:6px 8px 8px}#modo button{padding:0 8px}}
 :is(#aba,#dbsa){display:flex;background:var(--bg);border:1px solid var(--ln);border-radius:10px;padding:3px;gap:2px;margin:6px 0 8px}:is(#aba,#dbsa) button{flex:1;border:0;background:transparent;color:var(--tx2);border-radius:7px;min-height:38px;padding:0 4px;line-height:1.1}:is(#aba,#dbsa) small{display:block;font-size:10px;font-weight:600;opacity:.7;letter-spacing:.04em}:is(#aba,#dbsa) [aria-pressed=true]{background:var(--ac2);color:var(--ac)}
 #aj input[type=range],#cbr input[type=range]{color-scheme:dark}
@@ -260,17 +263,23 @@ body:not(.show) #lz:not(.fechado) .c .l2 .v{position:absolute;right:44px;top:14p
 </style></head><body>
 <header><h1><img src="logo.svg" alt="" width="32" height="32"><span>Palco <b>Aceso</b></span><small id="ver"></small></h1>
 <div id="modo" role="group" aria-label="Modo do painel"><button id="mSimp" title="Simples: só escolher as luzes, a cor e a potência">Simples</button><button id="mMont" title="Montagem: conectar, dar nomes, criar e editar cenas e playlists">Montagem</button><button id="mShow" title="Show: só os comandos de tocar; nada de editar ou apagar">Show</button></div>
-<button id="bsw" title="Branco do show: a luz branca das cenas marcadas com “Branco do show”. Toque para ajustar."><i id="bsq"></i><small>Branco<span> do show</span></small><b id="bst"></b><span class="bse" aria-hidden="true">✎</span></button>
+<button id="bsw" title="Show de hoje: o branco da frente e a potência do fundo que as cenas usam. Toque para ajustar."><i id="bsq"></i><b>Show de hoje</b><small id="bst"></small><span class="bse" aria-hidden="true">✎</span></button>
 <span class="sp"></span>
 <button class="p" id="add" title="Adicionar luz" aria-label="Adicionar luz">Adicionar luz</button><button id="eng" aria-label="Configurações" title="Configurações">⚙</button></header>
-<dialog id="dbs" aria-labelledby="dbst"><div class="topo"><h2 id="dbst"><span id="dbsq"></span>Branco do show</h2><button id="dbsx" aria-label="Fechar">✕</button></div>
-<p class="dica">A luz branca das cenas marcadas com “Branco do show”. Mudou aqui, mudam todas essas cenas na hora, até a que está tocando. Com o código de sincronização, muda também nos outros aparelhos.</p>
+<dialog id="dbs" aria-labelledby="dbst"><div class="topo"><h2 id="dbst">Show de hoje</h2><button id="dbsx" aria-label="Fechar">✕</button></div>
+<p class="dica">Acerte aqui para o palco de hoje. As cenas ligadas a estes ajustes mudam todas na hora, até a que está tocando. Com o código de sincronização, muda também nos outros aparelhos.</p>
+<h3><span id="dbsq"></span>Branco do show</h3>
 <div id="dbsa" role="group" aria-label="Como ajustar o Branco do show"><button type="button" data-m="cct">Temperatura<small>2800K a 6500K</small></button><button type="button" data-m="led">5 LEDs<small>RGBCW</small></button></div>
 <div class="campo" id="dbsct"><div class="li"><label for="dbsk">Temperatura</label><span><b id="dbskv"></b><i>K</i></span></div><input type="range" id="dbsk" min="2800" max="6500" step="100"></div>
 <div id="dbsl" hidden></div>
 <div class="campo"><div class="li"><label for="dbsb"><span class="iluz" aria-hidden="true"></span>Potência</label><span><button type="button" class="pm" id="dbsm" aria-label="Diminuir">−</button><button type="button" class="npot" id="dbsbv" title="Digitar a potência"></button><button type="button" class="pm" id="dbsp" aria-label="Aumentar">+</button></span></div><input type="range" id="dbsb" min="0" max="100" step="1"></div>
+<h3>Potência do fundo</h3><div id="fux"></div>
 <p class="limt" id="dbslim"></p>
-<div class="bt"><button type="button" id="dbsbo">BLACKOUT</button><button type="button" id="dbsun">↶ Desfazer</button><button type="button" class="p" id="dbsok">Pronto</button></div></dialog>
+<div class="bt" style="margin-top:4px"><button type="button" id="fucen">Escolher a potência do fundo das cenas…</button></div>
+<div class="bt fixo"><button type="button" id="dbsbo">BLACKOUT</button><button type="button" id="dbsun">↶ Desfazer</button><button type="button" class="p" id="dbsok">Pronto</button></div></dialog>
+<dialog id="dfu" aria-labelledby="dfut"><div class="topo"><h2 id="dfut">Potência do fundo nas cenas</h2><button type="button" id="dfux" aria-label="Fechar">✕</button></div>
+<p class="dica" id="dfud"></p><div id="dful"></div>
+<div class="bt fixo"><button type="button" id="dfus">Sugerir nas fixas</button><button type="button" id="dfuv">Cancelar</button><button type="button" class="p" id="dfuk"></button></div></dialog>
 <dialog id="dimp" aria-labelledby="dimpt"><div class="topo"><h2 id="dimpt">Importar cenas e playlists</h2><button id="dimpx" aria-label="Fechar">✕</button></div>
 <p class="dica" id="dimpd"></p>
 <div class="bt" style="flex-direction:column"><button type="button" class="p" id="dimpj">Juntar com as atuais (o que tiver o mesmo nome é substituído)</button><button type="button" id="dimps">Substituir tudo (apaga as cenas e playlists que não estão no arquivo)</button><button type="button" id="dimpv">Cancelar</button></div></dialog>
@@ -285,7 +294,7 @@ body:not(.show) #lz:not(.fechado) .c .l2 .v{position:absolute;right:44px;top:14p
 <div class="bt"><button type="button" class="p" id="trvn">Manter em <span class="limv">80</span>%</button>
 <button type="button" id="segura"><i></i><span>Segure 3 segundos para liberar por 5 minutos</span></button></div></dialog>
 <dialog id="sincd" aria-labelledby="sinct"><div class="topo"><h2 id="sinct">☁ Sincronizar</h2><button id="sincx" aria-label="Fechar">✕</button></div>
-<p class="dica">Com um código, as cenas, playlists, cores, nomes das luzes, grupos e o Branco do show ficam iguais em todos os aparelhos que usarem o mesmo código.</p>
+<p class="dica">Com um código, as cenas, playlists, cores, nomes das luzes, grupos e os ajustes do Show de hoje ficam iguais em todos os aparelhos que usarem o mesmo código.</p>
 <form id="nf"><input id="nc" aria-label="Código das cenas" autocomplete="off" autocapitalize="none" spellcheck="false" maxlength="60" placeholder="ex.: banda-azul-4821"><button class="p">Abrir</button></form>
 <div class="li" id="na" hidden><span>Código: <strong id="nm"></strong></span><button id="ns">Sair</button></div>
 <p id="ne" role="status"></p></dialog>
@@ -338,7 +347,7 @@ body:not(.show) #lz:not(.fechado) .c .l2 .v{position:absolute;right:44px;top:14p
 <div id="lc"></div><div class="bt"><button id="nova" class="p">Nova cor</button><button id="padrao">Voltar às cores originais</button></div></div></details>
 <details><summary>Cenas e playlists em arquivo</summary><div><p>Guarde uma cópia ou traga de outro aparelho ou de quem montou para você.</p>
 <div class="bt"><button type="button" id="exp">Exportar para arquivo</button><button type="button" id="imp">Importar de arquivo</button></div>
-<p>Para começar com algo pronto (entrada, balada, rock, pop, fala e fim, com a frente no Branco do show):</p><div class="bt"><button type="button" id="kit">Carregar as cenas do kit do iluminador</button></div><input type="file" id="impf" accept=".json,application/json" hidden></div></details>
+<p>Para começar com algo pronto (entrada, balada, rock, pop, fala e fim, com a frente no Branco do show e o fundo na potência do Show de hoje):</p><div class="bt"><button type="button" id="kit">Carregar as cenas do kit do iluminador</button></div><input type="file" id="impf" accept=".json,application/json" hidden></div></details>
 <details id="dflags"><summary id="flags">Para o Chrome lembrar as luzes</summary><div>
 <p id="estflags"></p>
 <p>Sem isto, a cada vez que abrir o painel, é preciso tocar em “Adicionar luz” de novo. Toque em <b>Copiar</b>, cole na barra de endereço do Chrome e mude para <b>Enabled</b>:</p>
@@ -368,7 +377,7 @@ body:not(.show) #lz:not(.fechado) .c .l2 .v{position:absolute;right:44px;top:14p
 <div class="campo led"><div class="li"><label for="l2n">Azul</label><span><button type="button" class="pm" data-c="l2" data-d="-1" aria-label="Diminuir Azul">−</button><input type="number" inputmode="numeric" id="l2n" min="0" max="100" step="1"><i>%</i><button type="button" class="pm" data-c="l2" data-d="1" aria-label="Aumentar Azul">+</button></span></div><input type="range" id="l2" aria-label="Azul" min="0" max="100" step="1" value="0"></div>
 <div class="campo led"><div class="li"><label for="l3n">Branco frio</label><span><button type="button" class="pm" data-c="l3" data-d="-1" aria-label="Diminuir Branco frio">−</button><input type="number" inputmode="numeric" id="l3n" min="0" max="100" step="1"><i>%</i><button type="button" class="pm" data-c="l3" data-d="1" aria-label="Aumentar Branco frio">+</button></span></div><input type="range" id="l3" aria-label="Branco frio" min="0" max="100" step="1" value="0"></div>
 <div class="campo led"><div class="li"><label for="l4n">Branco quente</label><span><button type="button" class="pm" data-c="l4" data-d="-1" aria-label="Diminuir Branco quente">−</button><input type="number" inputmode="numeric" id="l4n" min="0" max="100" step="1"><i>%</i><button type="button" class="pm" data-c="l4" data-d="1" aria-label="Aumentar Branco quente">+</button></span></div><input type="range" id="l4" aria-label="Branco quente" min="0" max="100" step="1" value="0"></div>
-<div class="campo" id="cbr"><div class="li"><label for="brn"><span class="iluz" aria-hidden="true"></span>Potência</label><span><button type="button" class="pm" data-c="br" data-d="-1" aria-label="Diminuir">−</button><input type="number" inputmode="none" readonly id="brn" title="Digitar a potência"><i>%</i><button type="button" class="pm" data-c="br" data-d="1" aria-label="Aumentar">+</button></span></div><input type="range" id="br" aria-label="Potência" min="0" max="100" step="1" value="50"><p class="limt" id="limt"></p><div id="lib" hidden><span id="libt"></span><button type="button" id="libx">Travar agora</button></div></div>
+<div class="campo" id="cbr"><div class="li"><label for="brn"><span class="iluz" aria-hidden="true"></span>Potência</label><span><button type="button" class="pm" data-c="br" data-d="-1" aria-label="Diminuir">−</button><input type="number" inputmode="none" readonly id="brn" title="Digitar a potência"><i>%</i><button type="button" class="pm" data-c="br" data-d="1" aria-label="Aumentar">+</button></span></div><input type="range" id="br" aria-label="Potência" min="0" max="100" step="1" value="50"><div class="fdl" id="fdl" role="group" aria-label="Usar a potência do fundo do show de hoje"></div><p class="limt" id="limt"></p><div id="lib" hidden><span id="libt"></span><button type="button" id="libx">Travar agora</button></div></div>
 </section>
 <section class="col" id="cen"><div class="h2l"><h2>Cenas</h2><select id="trc" aria-label="Transição ao tocar uma cena" title="Como a luz muda quando você toca numa cena"><option value="0">troca seca</option><option value="1">transição 1 s</option><option value="2">transição 2 s</option><option value="4">transição 4 s</option><option value="8">transição 8 s</option></select><button id="sincb" title="Sincronizar cenas online">☁ Sincronizar</button></div><div id="ce"></div><button id="sc" class="add2">＋ Salvar cena (cor de cada luz)</button></section>
 </div>
@@ -388,7 +397,7 @@ body:not(.show) #lz:not(.fechado) .c .l2 .v{position:absolute;right:44px;top:14p
 <footer id="acoes" hidden><button type="button" id="solb" title="Sair do solo e acender todas de novo" hidden></button><div id="pf" role="group" aria-label="Player"><button type="button" id="pfp" aria-label="Tocar" title="Tocar / pausar (Espaço)">▶</button><button type="button" id="pfi" title="Ir para o player completo"><span id="pfc"></span><span id="pft"></span></button><button type="button" id="pfn" aria-label="Próxima cena" title="Próxima cena (→)">⏭</button><i id="pfg"></i></div><button id="bo" title="Apaga tudo; toque de novo para voltar (tecla B)">BLACKOUT<kbd>B</kbd></button><button id="fl" title="Segure: todas em branco forte; solte: volta (tecla F)">FLASH<kbd>F</kbd><small>segure</small></button><button id="un" aria-label="Desfazer" title="Volta ao que as luzes estavam antes do último comando (Ctrl+Z)">↶<span class="tx"> Desfazer</span><kbd>Ctrl Z</kbd></button><button type="button" id="mstb" aria-expanded="false" aria-controls="mst" title="Baixa todas as luzes juntas"><small>MASTER</small><span id="mstv">100%</span></button><div id="mst"><label for="ger">MASTER</label><span class="iluz" aria-hidden="true"></span><input type="range" id="ger" min="0" max="100" step="1" value="100" title="Limita todas as luzes juntas, sem mudar as cores nem as cenas"><button type="button" id="gerv" title="Digitar o valor do MASTER">100%</button></div><div id="grm"><label for="gpr" id="gpn"></label><span class="iluz" aria-hidden="true"></span><input type="range" id="gpr" min="0" max="100" step="1" value="100"><button type="button" id="gpv" title="Digitar a potência do grupo">100%</button></div><button type="button" id="tc" aria-pressed="false" aria-label="Tela cheia" title="Tela cheia" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path class="ent" d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/><path class="sai" d="M9 4v5H4M20 9h-5V4M15 20v-5h5M4 15h5v5"/></svg></button></footer>
 <script>
 // ---- versão: mude a cada publicação
-const VERSAO='2026.12.26-9';
+const VERSAO='2026.12.26-10';
 'use strict';
 const DEMO=new URLSearchParams(location.search).has('demo');
 const CICLO=DEMO?1500:20000, FALHAS=3, REPETE=DEMO?4000:30000;
@@ -508,7 +517,8 @@ let interno=false;   // comandos do próprio painel (blackout, flash, desfazer) 
 function pinta(l,c,doPlayer){const mao=!doPlayer&&!interno;if(TR&&!cruzando)TR.de.delete(l);
   if(mao&&FT)cancelaFade();if(mao&&!cruzando)l.apg=false;   // escolher uma cor acende de novo a luz apagada no B; cena e player respeitam o B
   if(mao){guardaPasso();if(BO)avisoBO()}
-  if(!doPlayer&&P.toca)pausa();if(mao&&cenaManual!==null){cenaManual=null;listaCenas()}if(parou(l))return;l.ehShow=false;
+  if(!doPlayer&&P.toca)pausa();if(mao&&cenaManual!==null){cenaManual=null;listaCenas()}if(parou(l))return;l.ehShow=false;if(l.fd&&Math.round(c.b)!==potFU(l.fd))l.fd=null;   // trocar só a cor mantém a potência do fundo; mexer na potência solta
+
   if(c.b>LIM&&!livre(l)&&cruzando)c=comBrilho(c,LIM);   // cena guardada acima do limite: entra no limite, sem perguntar
   else if(c.b>LIM&&!livre(l)){pedidos.set(l,c);c=comBrilho(c,LIM);if(insistiu())pedeLiberacao();else{if(+$('br').value>LIM)$('br').value=LIM;mostra()}}
   else if(!doPlayer&&c.b<LIM){bateu=null;pedidos.delete(l)}
@@ -794,6 +804,7 @@ const CAMPOS=['ma','ke','sa','br',...LEDS];
 function mostra(){CAMPOS.forEach(i=>{const n=$(i+'n');if(document.activeElement!==n)n.value=$(i).value});
   document.body.dataset.m=modo;document.querySelectorAll('#aba button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===modo));
   document.querySelectorAll('.hsi,.cct,.led').forEach(e=>e.hidden=!e.classList.contains(modo));
+  {const L=alvos();$('fdl').querySelectorAll('button').forEach(b=>{const q=b.dataset.f;b.setAttribute('aria-pressed',L.length>0&&L.every(l=>l.fd===q));b.lastChild.textContent=potFU(q)+'%'})}
   $('ajg').textContent=nomeFoco();$('ajp').style.background=tom({...corPainel(),b:50})}
 function semLuz(){if(alvos().length)return false;msg(foco==='sel'?'Toque nas luzes que você quer mudar.':'Nenhuma luz em “'+nomeFoco()+'”.');return true}
 const bDe=l=>{const c=resolve(corDaLuz(l)||corDe(l));return c?Math.round(c.b):0};   // potência escolhida da luz (o blackout não mexe nela)
@@ -841,7 +852,12 @@ const bsOk=v=>{if(!v||typeof v!=='object'||!(v.k>=2800&&v.k<=10000&&v.b>=0&&v.b<
 let BS=(()=>{try{return bsOk(leExtra('§bs'))||bsOk(JSON.parse(guarda.get('bshow')))}catch{}})()||{k:2800,b:12};
 const topoBS=()=>limOn?LIM:100,bBS=()=>Math.min(BS.b,topoBS());   // o número mostrado é o que sai na luz: nunca passa do limite
 const corBS=()=>BS.led?{m:'led',v:BS.v.slice(),b:bBS()}:{m:'cct',k:BS.k,b:bBS()},textoBS=()=>(BS.led?'RGBCW':BS.k+'K')+' · '+bBS()+'%';
-const resolve=c=>c&&c.m==='show'?corBS():c;
+// potência do fundo do show de hoje: uma cor com f:'s' (suave) ou f:'f' (forte) usa a potência daqui. O b dela continua guardado: é a potência fixa de antes
+const NFU={s:'Fundo suave',f:'Fundo forte'},fuOk=v=>v&&['s','f'].every(q=>v[q]>=0&&v[q]<=100)?{s:Math.round(v.s),f:Math.round(v.f)}:null;
+let FU=(()=>{try{return fuOk(leExtra('§fundo'))||fuOk(JSON.parse(guarda.get('fundo')))}catch{}})()||{s:35,f:65};
+const potFU=q=>Math.min(FU[q],topoBS());
+const resolve=c=>{if(!c)return c;if(c.m==='show')return corBS();if(!c.f)return c;const{f,...x}=c;return comBrilho(x,potFU(f))};
+const liga1=(l,k)=>{l.ehShow=k.m==='show';l.fd=k.f||null};   // a luz lembra se segue o Branco do show ou a potência do fundo
 const corCrua=(c,l)=>(c.luzes&&c.luzes[l.chave])||l.gs.map(g=>c[g]).find(Boolean)||null;
 const corNaCena=(c,l)=>resolve(corCrua(c,l));
 const corDaLuz=l=>{const c=corDe(l);return c&&c.m==='rgb'?(l.cena||null):c};   // no player a luz está em RGBCW: vale a cor da cena
@@ -849,7 +865,7 @@ const tempoNovo=nome=>Math.max(Date.now(),((cenas.find(c=>c.nome===nome)||{}).t|
 function aplicaCena(c){if(ehLuz(foco)){const l=luzDoFoco();foco=l&&grupoOk(l.grupo)?l.grupo:'Todas';alvo()}   // a escolha de uma luz só era um retoque: a cena devolve o alvo ao grupo
   const T=1000*$('trc').value,de=new Map();if(T)luzes.forEach(l=>{const c0=corDe(l);if(c0&&corCrua(c,l))de.set(l,cruzado(l,P.toca?vetorAtual(l):rgbDe(c0)))});
   paraTR();if(T&&de.size){const t=TR={t0:performance.now(),T,de};t.timer=setInterval(()=>{if(TR!==t)return;if(performance.now()-t.t0>=T){paraTR();reenvia();assenta()}else reenvia()},PASSO)}
-  cruzando=true;try{luzes.forEach(l=>{const k=corCrua(c,l);if(k){pinta(l,{...resolve(k)});l.ehShow=k.m==='show'}})}finally{cruzando=false}cenaManual=c.nome;espelha();listaCenas();avisoBO()}
+  cruzando=true;try{luzes.forEach(l=>{const k=corCrua(c,l);if(k){pinta(l,{...resolve(k)});liga1(l,k)}})}finally{cruzando=false}cenaManual=c.nome;espelha();listaCenas();avisoBO()}
 let cenaManual=null;
 function paraTR(){if(TR)clearInterval(TR.timer);TR=null}
 $('trc').value=guarda.get('trc')||'0';if(!$('trc').value)$('trc').value='0';$('trc').onchange=()=>guarda.set('trc',$('trc').value);
@@ -873,7 +889,7 @@ function listaCenas(){if(arrastando)return;const tc=teclas();$('ce').replaceChil
 // ---- editor de cena
 let ed=null;   // {orig, cores:{chave:cor}, p:{playlist:0|[est,trans]}}
 const tituloLuz=k=>{const l=luzes.find(l=>l.chave===k);if(l)return l.nome();const v=leExtra('§luz:'+k);return(v&&v.nome)||k};
-function pegaCores(){const o={};luzes.forEach(l=>{const c=corDaLuz(l);if(c)o[l.chave]=l.ehShow?{m:'show'}:{...c}});return o}
+function pegaCores(){const o={};luzes.forEach(l=>{const c=corDaLuz(l);if(c)o[l.chave]=l.ehShow?{m:'show'}:{...c,...(l.fd?{f:l.fd}:{})}});return o}
 function abreCena(nome){const c=nome?cenas.find(x=>x.nome===nome):null;if(nome&&!c)return;
   const cores={};if(c){luzes.forEach(l=>{const k=corCrua(c,l);if(k)cores[l.chave]={...k}});if(c.luzes)for(const[k,v]of Object.entries(c.luzes))if(!cores[k])cores[k]={...v}}
   else Object.assign(cores,pegaCores());
@@ -892,19 +908,21 @@ function mostraCena(){
     const igual=x=>x.m===c.m&&(c.m==='led'?x.v.join()===c.v.join():c.m==='cct'?x.k===c.k:x.h===c.h&&x.s===c.s),i0=c.m==='show'?-1:cores.findIndex(igual);
     se.append(...(c.m!=='show'&&i0<0?[new Option(rotuloCor(c),'a')]:[]),new Option('Branco do show','s'),...cores.map((x,j)=>new Option(x.n,j)));
     se.value=c.m==='show'?'s':i0<0?'a':i0;se.setAttribute('aria-label','Cor de '+tituloLuz(k));
-    se.onchange=()=>{const v=se.value;if(v==='s')ed.cores[k]={m:'show'};else if(v!=='a'){const{n,...x}=cores[+v];ed.cores[k]={...x,b:c.m==='show'?x.b:c.b}}mostraCena()};
-    ra.type='range';ra.min=0;ra.max=Math.max(limOn?LIM:100,c.b||0);ra.step=1;ra.value=resolve(c).b;ra.disabled=c.m==='show';ra.title=c.m==='show'?'O Branco do show é ajustado no topo do painel':'';ra.setAttribute('aria-label','Potência de '+tituloLuz(k));
+    se.onchange=()=>{const v=se.value;if(v==='s')ed.cores[k]={m:'show'};else if(v!=='a'){const{n,...x}=cores[+v];ed.cores[k]={...x,b:c.m==='show'?x.b:c.b,...(c.f?{f:c.f}:{})}}mostraCena()};
+    const sf=document.createElement('select');sf.className='sfu';sf.append(new Option('Potência fixa',''),...['s','f'].map(q=>new Option(NFU[q],q)));sf.value=c.f||'';sf.hidden=c.m==='show';sf.setAttribute('aria-label','De onde vem a potência de '+tituloLuz(k));
+    sf.onchange=()=>{const{f,...x}=ed.cores[k];ed.cores[k]=sf.value?{...x,f:sf.value}:x;mostraCena()};
+    ra.type='range';ra.min=0;ra.max=Math.max(limOn?LIM:100,c.b||0);ra.step=1;ra.value=resolve(c).b;ra.disabled=c.m==='show'||!!c.f;ra.title=ra.disabled?'Ajuste em “Show de hoje”, no topo do painel':'';ra.setAttribute('aria-label','Potência de '+tituloLuz(k));
     const mos=()=>{const q=resolve(ed.cores[k]);i.style.background=q.b?tomLuz(q):'#000';i.style.filter=q.b?luzB(q.b):'';nn.textContent=q.b+'%'};mos();
-    ra.oninput=()=>{ed.cores[k]={...ed.cores[k],b:+ra.value};mos()};nn.type='button';nn.className='pc2 npot';nn.title='Digitar a potência';nn.disabled=c.m==='show';
+    ra.oninput=()=>{ed.cores[k]={...ed.cores[k],b:+ra.value};mos()};nn.type='button';nn.className='pc2 npot';nn.title='Digitar a potência';nn.disabled=ra.disabled;
     nn.onclick=()=>abrePot(tituloLuz(k),()=>+ra.value,v=>{ra.value=v;ra.oninput()},{max:+ra.max});
-    const rl=document.createElement('span');rl.className='rl';rl.append(iluz(),ra);d.append(i,b,se,rl,nn);return d}));
+    const rl=document.createElement('span');rl.className='rl';rl.append(iluz(),ra);d.append(i,b,se,sf,rl,nn);return d}));
   if(!Object.keys(ed.cores).length)$('dcel').textContent='Nenhuma cor guardada.';
   const nomes=nomesPl(),marca=(t,ch,f)=>{const lb=document.createElement('label'),cb=document.createElement('input');cb.type='checkbox';cb.checked=ch;cb.onchange=()=>f(cb.checked);lb.append(cb,t);return lb};
   $('dcep').replaceChildren(marca('Nenhuma',!Object.keys(ed.p).length,v=>{if(v)ed.p={};mostraCena()}),
     ...nomes.map(n=>marca(n,n in ed.p,v=>{if(v)ed.p[n]=0;else delete ed.p[n];mostraCena()})));
   $('dcepd').textContent=nomes.length?'Cenas em “Nenhuma” continuam funcionando no botão, só não entram no player.':'Ainda não há playlists. Crie uma em “＋ Nova playlist”.'}
 $('dcepega').onclick=()=>{ed.cores=pegaCores();ed.Frente=ed.Fundo=null;mostraCena()};
-$('dcever').onclick=()=>{luzes.forEach(l=>{const k=ed.cores[l.chave]||ed[l.grupo];if(k){pinta(l,{...resolve(k)});l.ehShow=k.m==='show'}});espelha()};
+$('dcever').onclick=()=>{luzes.forEach(l=>{const k=ed.cores[l.chave]||ed[l.grupo];if(k){pinta(l,{...resolve(k)});liga1(l,k)}});espelha()};
 $('dcex').onclick=$('dcevolta').onclick=fechaCena;
 $('dcesalva').onclick=async()=>{const nome=$('dcen').value.trim().replace(/^§+/,'').trim().slice(0,60);
   if(!nome){avisa('Dê um nome para a cena.');$('dcen').focus();return}
@@ -1009,7 +1027,7 @@ function geraOrdem(){const n=listaDoPlayer().map(c=>c.nome);return P.def.o==='em
 const luzesPlayer=()=>luzes.filter(l=>!parou(l));
 function vetorAtual(l){const k=P.ult.get(l);return k?k.split(',').map(Number):rgbDe(l.cor)}
 function iniciaTrans(c){const t=temposMs(c);P.cena=c;P.de=new Map();P.para=new Map();cenaManual=null;
-  luzesPlayer().forEach(l=>{const a=cruzado(l,vetorAtual(l)),k=corNaCena(c,l);P.de.set(l,a);P.para.set(l,k?rgbDe(k):a);if(k)l.cena={...k}});paraTR();
+  luzesPlayer().forEach(l=>{const a=cruzado(l,vetorAtual(l)),k=corNaCena(c,l);P.de.set(l,a);P.para.set(l,k?rgbDe(k):a);if(k){l.cena={...k};liga1(l,corCrua(c,l))}});paraTR();
   P.tr=t.r*P.fator;P.est=t.e*P.fator;P.fase='trans';P.t0=performance.now();listaCenas()}
 function proxima(){const nomes=new Set(listaDoPlayer().map(c=>c.nome));if(!nomes.size){para();msg('A playlist ficou sem cenas.');return}
   for(let tentou=0;tentou<=P.ordem.length;tentou++){P.i++;if(P.i>=P.ordem.length){P.ordem=geraOrdem();P.i=0}
@@ -1084,12 +1102,15 @@ let codigo=guarda.get('codigo')||'',ocupado=null,deNovo=false;
 // as seções abertas ou fechadas só são lidas ao abrir o painel: vale a primeira busca, se chegar em até 5 s. Depois disso, outro aparelho não mexe nesta tela
 let lendoRet=true;setTimeout(()=>{lendoRet=false},5000);
 const int=(v,a,b)=>Number.isInteger(v)&&v>=a&&v<=b;
-const corOk=c=>!c||typeof c!=='object'?null:c.m==='show'?{m:'show'}:c.m==='cct'&&int(c.k,2800,10000)&&int(c.b,0,100)?{m:'cct',k:c.k,b:c.b}:c.m==='hsi'&&int(c.h,0,360)&&int(c.s,0,100)&&int(c.b,0,100)?{m:'hsi',h:c.h,s:c.s,b:c.b}:c.m==='led'&&Array.isArray(c.v)&&c.v.length===5&&c.v.every(x=>int(x,0,100))&&int(c.b,0,100)?{m:'led',v:c.v.slice(),b:c.b}:null;
+const corOk=c=>{const r=corOk1(c);if(r&&r.m!=='show'&&(c.f==='s'||c.f==='f'))r.f=c.f;return r};
+const corOk1=c=>!c||typeof c!=='object'?null:c.m==='show'?{m:'show'}:c.m==='cct'&&int(c.k,2800,10000)&&int(c.b,0,100)?{m:'cct',k:c.k,b:c.b}:c.m==='hsi'&&int(c.h,0,360)&&int(c.s,0,100)&&int(c.b,0,100)?{m:'hsi',h:c.h,s:c.s,b:c.b}:c.m==='led'&&Array.isArray(c.v)&&c.v.length===5&&c.v.every(x=>int(x,0,100))&&int(c.b,0,100)?{m:'led',v:c.v.slice(),b:c.b}:null;
 const curta=c=>c.m==='show'?'w':c.m==='led'?`x${c.v.join('.')}.${c.b}`:c.m==='cct'?`k${c.k}.${c.b}`:`h${c.h}.${c.s}.${c.b}`;
 const longa=v=>{if(typeof v!=='string')return null;if(v==='w')return{m:'show'};let m=/^k(\d+)\.(\d+)$/.exec(v);if(m)return corOk({m:'cct',k:+m[1],b:+m[2]});
   m=/^h(\d+)\.(\d+)\.(\d+)$/.exec(v);if(m)return corOk({m:'hsi',h:+m[1],s:+m[2],b:+m[3]});
   m=/^x(\d+(?:\.\d+){5})$/.exec(v);if(!m)return null;const n=m[1].split('.').map(Number);return corOk({m:'led',v:n.slice(0,5),b:n[5]})};
-function pacote(c){const o={Frente:c.Frente,Fundo:c.Fundo};if(c.luzes){o.l={};for(const[k,v]of Object.entries(c.luzes))o.l[k]=curta(v)}if(c.p&&Object.keys(c.p).length)o.p=c.p;if(Number.isInteger(c.ord))o.o=c.ord;if(Number.isInteger(c.k))o.k=c.k;
+function pacote(c){const o={Frente:c.Frente,Fundo:c.Fundo};if(c.luzes){o.l={};for(const[k,v]of Object.entries(c.luzes))o.l[k]=curta(v)}
+  if(c.luzes){const v=Object.keys(o.l).map(k=>c.luzes[k].f||'-').join('');if(/[sf]/.test(v))o.f=v}   // uma letra por luz, na ordem de o.l: uma versão antiga do painel ignora e usa a potência fixa
+  if(c.p&&Object.keys(c.p).length)o.p=c.p;if(Number.isInteger(c.ord))o.o=c.ord;if(Number.isInteger(c.k))o.k=c.k;
   let j=JSON.stringify(o);if(j.length>300){delete o.Frente;delete o.Fundo;j=JSON.stringify(o)}return j.length<=300?j:null}
 async function pede(url,op){const c=new AbortController(),t=setTimeout(()=>c.abort(),12000);
   try{const r=await fetch(url,{...op,signal:c.signal,cache:'no-store'});if(!r.ok)throw Error('resposta '+r.status);return await r.json()}finally{clearTimeout(t)}}
@@ -1106,7 +1127,7 @@ async function troca1(){
     if(r.j==='x'){if(i>=0)cenas.splice(i,1);apagadas[r.n]=r.t;continue}
     let j;try{j=JSON.parse(r.j)}catch{continue}
     const Frente=corOk(j&&j.Frente),Fundo=corOk(j&&j.Fundo);let lz=null;
-    if(j&&j.l&&typeof j.l==='object'){lz={};for(const[k,v]of Object.entries(j.l)){const c=k.length<=64&&longa(v);if(c)lz[k]=c}if(!Object.keys(lz).length)lz=null}
+    if(j&&j.l&&typeof j.l==='object'){lz={};for(const[k,v]of Object.entries(j.l)){const c=k.length<=64&&longa(v);if(c){const f=typeof j.f==='string'&&j.f[Object.keys(j.l).indexOf(k)];if(c.m!=='show'&&(f==='s'||f==='f'))c.f=f;lz[k]=c}}if(!Object.keys(lz).length)lz=null}
     if(!Frente&&!Fundo&&!lz)continue;
     let pl=null;if(j.p&&typeof j.p==='object'){pl={};for(const[k,v]of Object.entries(j.p)){const t=x=>x===null||(Number.isFinite(x)&&x>=0&&x<=3600);
       if(typeof k==='string'&&k.length<=40&&(v===0||(Array.isArray(v)&&(v.length===2||(v.length===3&&Number.isInteger(v[2])&&v[2]>=0&&v[2]<1000))&&t(v[0])&&t(v[1]))))pl[k]=v}if(!Object.keys(pl).length)pl=null}
@@ -1175,7 +1196,7 @@ $('som').onclick=()=>{liga();som(true)};
 // ---- configurações e cores editáveis
 const PADRAO=[['Vermelho',0,100],['Laranja',25,100],['Amarelo',55,100],['Verde',120,100],['Ciano',180,100],['Azul',235,100],['Magenta',315,100],['Roxo',275,100]]
   .map(([n,h,s])=>({n,m:'hsi',h,s,b:50})).concat([{n:'Âmbar',m:'led',v:[30,7,0,0,5],b:42},{n:'Lavanda',m:'hsi',h:260,s:55,b:50},{n:'Salmão',m:'hsi',h:12,s:60,b:50}],[{n:'Branco quente',m:'cct',k:3200,b:10},{n:'Branco frio',m:'cct',k:5600,b:50}]);
-const daLista=c=>{const k=c&&typeof c.n==='string'&&c.n.trim().slice(0,30),v=corOk(c);return k&&v?{n:k,...v}:null};
+const daLista=c=>{const k=c&&typeof c.n==='string'&&c.n.trim().slice(0,30),v=corOk1(c);return k&&v?{n:k,...v}:null};
 const temCores=()=>Object.keys(extras).some(n=>n.startsWith('§cor:'));
 if(!temCores())try{const g=JSON.parse(guarda.get('cores'));if(Array.isArray(g))g.map(daLista).filter(Boolean).forEach((c,o)=>poeExtra('§cor:'+c.n,{...c,o},1))}catch{}
 if(temCores())PADRAO.slice(8,11).forEach((c,i)=>{const n='§cor:'+c.n;if(!extras[n])poeExtra(n,{...c,n:undefined,o:100+i},1)});   // cores que entraram depois: chegam uma vez; se foram apagadas, ficam apagadas
@@ -1194,8 +1215,8 @@ function listaCores(){
       alvos().forEach(l=>pinta(l,comBrilho(x,bDe(l)||c.b||50)));espelha()};return b};   // troca só a cor: cada luz fica na potência em que estava (a da cor só vale se a luz estiver em 0%)
   $('am').replaceChildren(...[['Cores','hsi'],['5 LEDs (RGBCW)','led'],['Brancos','cct']].flatMap(([t,m])=>{const l=cores.filter(c=>c.m===m);
     const r=document.createElement('div'),g=document.createElement('div');r.className='rot';r.textContent=t;g.className='gp';r.dataset.t=g.dataset.t=m;g.append(...l.map(bota));
-    if(m==='cct'){const b=document.createElement('button');b.className='bsb';b.title='O branco ajustado para o show de hoje (no topo)';b.textContent='Branco do show';b.style.background=tom({m:'show'});
-      b.onclick=()=>{if(!alvos().length)return;alvos().forEach(l=>{pinta(l,resolve({m:'show'}));l.ehShow=true});espelha()};g.prepend(b)}
+    if(m==='cct'){const b=document.createElement('button');b.className='bsb';b.title='O branco ajustado em “Show de hoje” (no topo)';b.textContent='Branco do show';b.style.background=tom({m:'show'});
+      b.onclick=()=>{if(!alvos().length)return;alvos().forEach(l=>{pinta(l,resolve({m:'show'}));liga1(l,{m:'show'})});espelha()};g.prepend(b)}
     return l.length||m==='cct'?[r,g]:[]}));
   $('lc').replaceChildren(...cores.map((c,i)=>{const d=document.createElement('div'),a=document.createElement('button'),up=document.createElement('button');
     d.className='lin';a.type=up.type='button';a.className='nm';a.style.background=tom(c);
@@ -1212,7 +1233,7 @@ function aplicaExtras(){                       // chegou algo de outro aparelho
   if(editando>=0)atrasado=true;else{cores=coresGuardadas();listaCores()}
   let g=false;luzes.forEach(l=>{l.q('.n').textContent=l.nome();const v=leExtra('§luz:'+l.chave);
     const a=gruposDe(v)||l.gs.filter(grupoOk),ng=a.length?a:[grupos()[0][0]];if(ng.join()!==l.gs.join()){l.gs=ng;g=true}atualiza(l)});
-  ordena();if(luzes.length)alvo();if(g)espelha();listaPls();recebeBS();if(lendoRet)recebeRet()}
+  ordena();if(luzes.length)alvo();if(g)espelha();listaPls();recebeBS();recebeFU();if(lendoRet)recebeRet()}
 // ---- ordem dos cartões (vai junto com o nome da luz, pelo código)
 const posDe=l=>{const p=(l.cfg?l.cfg():{}).p;return Number.isFinite(p)?p:1e6+luzes.indexOf(l)};
 function ordena(){const ant=luzes.map(l=>l.chave).join();luzes.sort((a,b)=>posDe(a)-posDe(b));
@@ -1344,10 +1365,10 @@ $('eng').onclick=()=>{$('csom').checked=somBat;$('csomd').checked=somOff;$('csom
 function mostraResumo(){$('cfgsom').textContent=[somBat&&'bateria em '+somNivel+'%',somOff&&'luz desconectada'].filter(Boolean).join(' · ')||'desligado';$('cfglim').textContent=limOn?LIM+'%':'desligado'}
 $('fecha').onclick=()=>$('cfg').close();
 // ---- comandos de show: blackout, flash, desfazer, atalhos e modos
-const fotografa=()=>new Map(luzes.map(l=>{const c=corDaLuz(l)||corDe(l);return[l,{c:c?{...c}:null,show:!!l.ehShow}]}));
+const fotografa=()=>new Map(luzes.map(l=>{const c=corDaLuz(l)||corDe(l);return[l,{c:c?{...c}:null,show:!!l.ehShow,fd:l.fd||null}]}));
 function guardaPasso(tipo='cor'){const t=Date.now(),junto=t-ultPasso<1200&&tipo===ultTipo;ultPasso=t;ultTipo=tipo;if(junto)return;   // um passo por gesto (arrastar conta como um)
-  HIST.push(tipo==='bs'?{bs:{...BS}}:{m:fotografa()});if(HIST.length>30){HIST.shift();if(BO)BO.h--}acoes()}
-function devolve(foto){interno=true;try{foto.forEach((v,l)=>{if(v.c&&luzes.includes(l)){pinta(l,v.show?corBS():{...v.c},true);l.ehShow=v.show}})}finally{interno=false}espelha()}
+  HIST.push(tipo==='bs'?{bs:{...BS}}:tipo.startsWith('fu')?{fu:{...FU}}:{m:fotografa()});if(HIST.length>30){HIST.shift();if(BO)BO.h--}acoes()}
+function devolve(foto){interno=true;try{foto.forEach((v,l)=>{if(v.c&&luzes.includes(l)){pinta(l,v.show?corBS():v.fd?comBrilho({...v.c},potFU(v.fd)):{...v.c},true);l.ehShow=v.show;l.fd=v.fd}})}finally{interno=false}espelha()}
 function blackout(){if(FL)return;ultPasso=0;
   if(BO){const b=BO;BO=null;if(P.toca)P.t0=performance.now()-Math.max(0,b.t0-P.t0);msg('')}   // o player continua do ponto em que parou
   else{clearInterval(FT);FT=0;FD=1;paraEf(true);paraTR();BO={t0:performance.now(),h:HIST.length};msg('')}
@@ -1418,7 +1439,7 @@ mostraGer();mostraEf();
 // Desfazer: no blackout, desfaz primeiro o que foi mudado nele; sem nada mudado, acende de novo. Nunca volta para dentro de um blackout
 function desfaz(){if(FL)return;if(FT)cancelaFade();if(BO&&HIST.length<=BO.h){blackout();return}
   const f=HIST.pop();ultPasso=0;if(!f){msg('Nada para desfazer.');return}
-  if(f.bs)trocaBS(f.bs,'desfaz');else{if(P.toca)pausa();devolve(f.m);cenaManual=null;listaCenas()}acoes()}
+  if(f.bs)trocaBS(f.bs,'desfaz');else if(f.fu)trocaFU(f.fu,'desfaz');else{if(P.toca)pausa();devolve(f.m);cenaManual=null;listaCenas()}acoes()}
 function acoes(){const b=$('bo'),t=BO?'VOLTAR':simples()?'APAGAR':'BLACKOUT';b.classList.toggle('on',!!BO);b.firstChild.textContent=t;$('dbsbo').textContent=t;$('dbsbo').classList.toggle('on',!!BO);$('un').disabled=$('dbsun').disabled=!HIST.length&&!BO}
 $('bo').onclick=$('dbsbo').onclick=blackout;$('un').onclick=$('dbsun').onclick=desfaz;
 $('fl').onpointerdown=e=>{if(e.button)return;e.preventDefault();flash(true)};['pointerup','pointerleave','pointercancel'].forEach(t=>$('fl').addEventListener(t,()=>flash(false)));
@@ -1469,7 +1490,7 @@ function poeModo(m){const si=m==='simples',sh=si||m==='show',B=document.body.cla
 $('mSimp').onclick=()=>poeModo('simples');$('mMont').onclick=()=>poeModo('mont');$('mShow').onclick=()=>poeModo('show');
 {let m=null;try{m=localStorage.getItem((DEMO?'demo:':'')+'modo')}catch{}poeModo(['simples','mont','show'].includes(m)?m:DEMO?'mont':'simples')}   // primeira visita: Simples; na demonstração, tudo à mostra
 const digitando=e=>{const t=e.target;return document.querySelector('dialog[open]')||t&&(t.isContentEditable||/^(INPUT|SELECT|TEXTAREA)$/.test(t.tagName)&&t.type!=='range')};
-// com uma janela aberta, B e F continuam valendo (menos ao digitar num campo); na do Branco do show, também o Ctrl+Z
+// com uma janela aberta, B e F continuam valendo (menos ao digitar num campo); na do Show de hoje, também o Ctrl+Z
 addEventListener('pointerup',e=>{const t=e.target;if(t&&t.type==='range'&&!t.closest('dialog'))setTimeout(()=>t.blur())},true);   // solta o fader depois do uso: a seta → volta a ser do player
 addEventListener('keydown',e=>{const k=e.key.toLowerCase(),t=e.target,campo=t&&(t.isContentEditable||/^(INPUT|SELECT|TEXTAREA)$/.test(t.tagName)&&!/^(range|checkbox)$/.test(t.type));
   if(document.querySelector('dialog[open]')&&!campo&&!e.altKey&&luzes.length){const c=e.ctrlKey||e.metaKey;
@@ -1500,7 +1521,7 @@ function trocaBS(n,de){if(!de)guardaPasso('bs');BS=n;guarda.set('bshow',JSON.str
   else luzes.forEach(l=>{if(l.ehShow){interno=true;try{pinta(l,corBS(),true)}finally{interno=false}l.ehShow=true}});
   listaCenas();listaCores();const m=modo;espelha();ficaNaAba(m)}
 function recebeBS(){if(bsT)return;const v=bsOk(leExtra('§bs'));if(v&&JSON.stringify(v)!==JSON.stringify(bsOk(BS)))trocaBS(v,'outro')}
-$('bsw').onclick=()=>{mostraBS();$('dbs').showModal()};$('dbsx').onclick=$('dbsok').onclick=()=>$('dbs').close();
+$('bsw').onclick=()=>{mostraBS();mostraFU();$('dbs').showModal()};$('dbsx').onclick=$('dbsok').onclick=()=>$('dbs').close();
 $('dbsk').oninput=()=>mudaBS(+$('dbsk').value,bBS());$('dbsb').oninput=()=>mudaBS(BS.k,+$('dbsb').value);
 $('dbsbv').onclick=()=>abrePot('Branco do show',bBS,v=>mudaBS(BS.k,v),{max:topoBS()});$('dbsm').onclick=()=>mudaBS(BS.k,bBS()-1);$('dbsp').onclick=()=>mudaBS(BS.k,bBS()+1);
 [['Vermelho','#f33'],['Verde','#2d5'],['Azul','#48f'],['Branco frio','#dbe8ff'],['Branco quente','#ffc27a']].forEach(([n,cor],i)=>{const d=document.createElement('div'),t=document.createElement('label'),a=document.createElement('input'),p=document.createElement('button');
@@ -1508,6 +1529,45 @@ $('dbsbv').onclick=()=>abrePot('Branco do show',bBS,v=>mudaBS(BS.k,v),{max:topoB
   p.onclick=()=>{const v=ledsBS();abrePot('Branco do show · '+n,()=>ledsBS()[i],x=>ledBS(i,x),{max:topoBS()-soma(v)+v[i]})};d.append(t,a,p);$('dbsl').append(d)});
 document.querySelectorAll('#dbsa button').forEach(b=>b.onclick=()=>modoBS(b.dataset.m==='led'));
 mostraBS();
+// ---- potência do fundo do show de hoje (FU)
+['s','f'].forEach(q=>{const d=document.createElement('div');d.className='campo';
+  d.innerHTML=`<div class="li"><label for="fu${q}"><span class="iluz" aria-hidden="true"></span>${NFU[q]}</label><span><button type="button" class="pm" aria-label="Diminuir ${NFU[q]}">−</button><button type="button" class="npot" title="Digitar a potência"></button><button type="button" class="pm" aria-label="Aumentar ${NFU[q]}">+</button></span></div><input type="range" id="fu${q}" min="0" max="100" step="1">`;
+  $('fux').append(d);const[a,n,m]=d.querySelectorAll('button'),r=$('fu'+q);r.oninput=()=>mudaFU(q,+r.value);a.onclick=()=>mudaFU(q,potFU(q)-1);m.onclick=()=>mudaFU(q,potFU(q)+1);
+  n.onclick=()=>abrePot(NFU[q],()=>potFU(q),v=>mudaFU(q,v),{max:topoBS()})});
+function mostraFU(){['s','f'].forEach(q=>{const r=$('fu'+q);r.max=topoBS();r.value=potFU(q);r.closest('.campo').querySelector('.npot').textContent=potFU(q)+'%'})}
+let fuT=0;
+const mudaFU=(q,b)=>{b=Math.min(topoBS(),Math.max(0,Math.round(b)));if(b!==potFU(q))trocaFU({...FU,[q]:b},'',q)};
+function trocaFU(n,de,q=''){if(!de)guardaPasso('fu'+q);FU=n;guarda.set('fundo',JSON.stringify(FU));mostraFU();
+  if(de!=='outro'){clearTimeout(fuT);fuT=setTimeout(()=>{fuT=0;if(poeExtra('§fundo',FU))sincroniza()},300)}
+  aplicaFU()}
+function aplicaFU(){
+  if(P.toca&&P.cena)luzesPlayer().forEach(l=>{const k=corCrua(P.cena,l);if(k&&k.f){const r=resolve(k);P.para.set(l,rgbDe(r));l.cena=r}});
+  else luzes.forEach(l=>{const f=l.fd,c=corDaLuz(l)||corDe(l);if(f&&c){interno=true;try{pinta(l,comBrilho({...c},potFU(f)),true)}finally{interno=false}l.fd=f}});
+  listaCenas();const m=modo;espelha();ficaNaAba(m)}
+function recebeFU(){if(fuT)return;const v=fuOk(leExtra('§fundo'));if(v&&(v.s!==FU.s||v.f!==FU.f))trocaFU(v,'outro')}
+// no Ajuste fino: a potência das luzes escolhidas passa a seguir a do show de hoje. Tocar de novo solta, sem mudar a luz
+$('fdl').append(...['s','f'].map(q=>{const b=document.createElement('button');b.type='button';b.dataset.f=q;b.append(NFU[q]+' ',document.createElement('b'));
+  b.onclick=()=>{if(semLuz())return;ultPasso=0;const L=alvos();if(L.every(l=>l.fd===q)){guardaPasso();L.forEach(l=>l.fd=null)}
+    else L.forEach(l=>{pinta(l,comBrilho({...(corDaLuz(l)||corDe(l)||corPainel())},potFU(q)));if(!parou(l))l.fd=q});espelha()};return b}));
+// quais cenas usam a potência do fundo. O branco só conta como fundo quando a frente é diferente dele; fundo apagado fica de fora
+function fundosDe(c){const ehF=k=>{const l=luzes.find(x=>x.chave===k),g=l?l.gs:gruposDe(leExtra('§luz:'+k))||[];return g.includes('Fundo')&&!g.includes('Frente')},F=c.Frente;
+  return[...Object.entries(c.luzes||{}).filter(([k])=>ehF(k)).map(x=>x[1]),c.Fundo].filter(x=>x&&x.m!=='show'&&(x.f||x.b>0)&&!(x.m==='cct'&&F&&F.m==='cct'&&F.k===x.k))}
+let fuLinhas=[];
+function abreFU(){const algum=cenas.some(c=>fundosDe(c).some(x=>x.f));
+  fuLinhas=cenas.map(c=>{const L=fundosDe(c);if(!L.length)return null;const fs=new Set(L.map(x=>x.f||'')),era=fs.size===1?[...fs][0]:'m',b=Math.max(...L.map(x=>x.b)),sug=b<=50?'s':'f';
+    const d=document.createElement('div'),t=document.createElement('span'),s=document.createElement('select');d.className='lfu';t.textContent=c.nome;
+    s.append(...(era==='m'?[new Option('Como está','m')]:[]),new Option('Fixa: '+[...new Set(L.map(x=>x.b))].join(' e ')+'%',''),new Option(NFU.s,'s'),new Option(NFU.f,'f'));s.setAttribute('aria-label','Potência do fundo em '+c.nome);
+    s.value=!algum?sug:era;d.append(t,s);const o={nome:c.nome,era,sug,s,d};s.onchange=contaFU;return o}).filter(Boolean);
+  $('dfud').textContent=!fuLinhas.length?'Nenhuma cena tem luz no fundo.':algum?'Escolha, em cada cena, de onde vem a potência do fundo. A cor não muda.':'Esta é a sugestão: até 50% vira Fundo suave; acima disso, Fundo forte. A cor não muda, e dá para voltar para a potência fixa quando quiser.';
+  $('dful').replaceChildren(...fuLinhas.map(o=>o.d));contaFU();$('dfu').showModal()}
+function contaFU(){const n=fuLinhas.filter(o=>{const m=o.s.value!==o.era;o.d.classList.toggle('muda',m);return m}).length;$('dfuk').textContent=n?`Mudar ${n} cena${n>1?'s':''}`:'Nada a mudar';$('dfuk').disabled=!n;$('dfus').hidden=!fuLinhas.some(o=>o.s.value==='')}
+$('fucen').onclick=abreFU;$('dfux').onclick=$('dfuv').onclick=()=>$('dfu').close();$('dfus').onclick=()=>{fuLinhas.forEach(o=>{if(o.s.value==='')o.s.value=o.sug});contaFU()};
+$('dfuk').onclick=()=>{let n=0;const nao=[];fuLinhas.forEach(o=>{const c=cenas.find(x=>x.nome===o.nome),v=o.s.value;if(!c||v===o.era||v==='m')return;
+    const L=fundosDe(c),antes=L.map(x=>x.f),poe=(x,f)=>{if(f)x.f=f;else delete x.f},cabia=pacote(c);L.forEach(x=>poe(x,v));
+    if(cabia&&!pacote(c)){L.forEach((x,i)=>poe(x,antes[i]));nao.push(c.nome);return}
+    c.t=tempoNovo(c.nome);n++;if(!P.toca&&cenaManual===c.nome)luzes.forEach(l=>{const k=corCrua(c,l);if(k)liga1(l,k)})});
+  $('dfu').close();salvaLocal();sincroniza();aplicaFU();if(nao.length)avisa('Não coube no banco e ficou como estava: '+nao.join(', ')+'.')};
+mostraFU();espelha();
 // ---- cenas e playlists em arquivo
 function exporta(){const pls=nomesPl().map(n=>({nome:n,...leExtra('§pl:'+n)}));
   const dado={app:'palco-aceso',versao:1,criado:new Date().toISOString(),cenas:cenas.map(({nome,Frente,Fundo,luzes:lz,p,k})=>({nome,Frente,Fundo,...(lz?{luzes:lz}:{}),...(p?{p}:{}),...(Number.isInteger(k)?{k}:{})})),playlists:pls,cores,grupos:grupos()};
@@ -1534,7 +1594,7 @@ function aplicaImporte(tudo){const d=importe;importe=null;$('dimp').close();if(!
   if(P.pl&&!plDef(P.pl))para();salvaLocal();alvo();sincroniza();msg(`Importado: ${d.cenas.length} cenas e ${d.pls.length} playlists.`)}
 $('exp').onclick=exporta;$('imp').onclick=()=>$('impf').click();
 // Kit do iluminador: cenas e playlists prontas, com a frente no "Branco do show"
-const KIT="{\"app\":\"palco-aceso\",\"versao\":1,\"sobre\":\"Kit do iluminador: frente no Branco do show (ajuste no topo do painel) e fundo fazendo o clima. Cenas 'Tudo...' pintam o palco inteiro.\",\"cenas\":[{\"nome\":\"Entrada · frente acesa, fundo roxo\",\"Frente\":{\"m\":\"show\"},\"Fundo\":{\"m\":\"hsi\",\"h\":270,\"s\":100,\"b\":35},\"p\":{\"Entrada do show\":[null,null,0]},\"k\":1},{\"nome\":\"Entrada · frente acesa, fundo azul-noite\",\"Frente\":{\"m\":\"show\"},\"Fundo\":{\"m\":\"hsi\",\"h\":230,\"s\":100,\"b\":30},\"p\":{\"Entrada do show\":[null,null,1]}},{\"nome\":\"Fala entre músicas\",\"Frente\":{\"m\":\"show\"},\"Fundo\":{\"m\":\"cct\",\"k\":2800,\"b\":0},\"k\":2},{\"nome\":\"Balada · fundo âmbar\",\"Frente\":{\"m\":\"show\"},\"Fundo\":{\"m\":\"hsi\",\"h\":32,\"s\":100,\"b\":40},\"p\":{\"Balada\":[null,null,0]},\"k\":3},{\"nome\":\"Balada · fundo vinho\",\"Frente\":{\"m\":\"show\"},\"Fundo\":{\"m\":\"hsi\",\"h\":340,\"s\":100,\"b\":35},\"p\":{\"Balada\":[null,null,1]}},{\"nome\":\"Balada · fundo azul suave\",\"Frente\":{\"m\":\"show\"},\"Fundo\":{\"m\":\"hsi\",\"h\":215,\"s\":85,\"b\":35},\"p\":{\"Balada\":[null,null,2]},\"k\":5},{\"nome\":\"Balada · fundo âmbar quente\",\"Frente\":{\"m\":\"show\"},\"Fundo\":{\"m\":\"hsi\",\"h\":22,\"s\":100,\"b\":45},\"p\":{\"Balada\":[null,null,3]}},{\"nome\":\"Rock · fundo vermelho\",\"Frente\":{\"m\":\"show\"},\"Fundo\":{\"m\":\"hsi\",\"h\":0,\"s\":100,\"b\":70},\"p\":{\"Rock\":[null,null,0]},\"k\":4},{\"nome\":\"Rock · fundo laranja\",\"Frente\":{\"m\":\"show\"},\"Fundo\":{\"m\":\"hsi\",\"h\":22,\"s\":100,\"b\":70},\"p\":{\"Rock\":[null,null,1]}},{\"nome\":\"Rock · fundo branco frio\",\"Frente\":{\"m\":\"show\"},\"Fundo\":{\"m\":\"cct\",\"k\":6500,\"b\":60},\"p\":{\"Rock\":[null,null,2]}},{\"nome\":\"Rock · fundo magenta\",\"Frente\":{\"m\":\"show\"},\"Fundo\":{\"m\":\"hsi\",\"h\":315,\"s\":100,\"b\":70},\"p\":{\"Rock\":[null,null,3]}},{\"nome\":\"Pop · fundo ciano\",\"Frente\":{\"m\":\"show\"},\"Fundo\":{\"m\":\"hsi\",\"h\":185,\"s\":100,\"b\":60},\"p\":{\"Pop colorido\":[null,null,0]},\"k\":6},{\"nome\":\"Pop · fundo rosa\",\"Frente\":{\"m\":\"show\"},\"Fundo\":{\"m\":\"hsi\",\"h\":320,\"s\":90,\"b\":60},\"p\":{\"Pop colorido\":[null,null,1]}},{\"nome\":\"Pop · fundo verde-limão\",\"Frente\":{\"m\":\"show\"},\"Fundo\":{\"m\":\"hsi\",\"h\":95,\"s\":100,\"b\":60},\"p\":{\"Pop colorido\":[null,null,2]}},{\"nome\":\"Pop · fundo amarelo\",\"Frente\":{\"m\":\"show\"},\"Fundo\":{\"m\":\"hsi\",\"h\":50,\"s\":100,\"b\":60},\"p\":{\"Pop colorido\":[null,null,3]}},{\"nome\":\"Pop · fundo roxo\",\"Frente\":{\"m\":\"show\"},\"Fundo\":{\"m\":\"hsi\",\"h\":275,\"s\":100,\"b\":60},\"p\":{\"Pop colorido\":[null,null,4]}},{\"nome\":\"Tudo vermelho (clímax)\",\"Frente\":{\"m\":\"hsi\",\"h\":0,\"s\":100,\"b\":60},\"Fundo\":{\"m\":\"hsi\",\"h\":0,\"s\":100,\"b\":80},\"k\":7},{\"nome\":\"Tudo azul (momento íntimo)\",\"Frente\":{\"m\":\"hsi\",\"h\":230,\"s\":100,\"b\":25},\"Fundo\":{\"m\":\"hsi\",\"h\":230,\"s\":100,\"b\":45},\"k\":8},{\"nome\":\"Fim de música · tudo forte\",\"Frente\":{\"m\":\"cct\",\"k\":4500,\"b\":60},\"Fundo\":{\"m\":\"hsi\",\"h\":30,\"s\":100,\"b\":80},\"k\":9},{\"nome\":\"Agradecimento · branco geral\",\"Frente\":{\"m\":\"cct\",\"k\":3200,\"b\":40},\"Fundo\":{\"m\":\"cct\",\"k\":3200,\"b\":40},\"k\":0}],\"playlists\":[{\"nome\":\"Entrada do show\",\"e\":30,\"r\":25,\"o\":\"seq\"},{\"nome\":\"Balada\",\"e\":25,\"r\":15,\"o\":\"seq\"},{\"nome\":\"Rock\",\"e\":4,\"r\":1,\"o\":\"emb\"},{\"nome\":\"Pop colorido\",\"e\":6,\"r\":2,\"o\":\"emb\"}]}";
+const KIT="{\"app\":\"palco-aceso\",\"versao\":1,\"sobre\":\"Kit do iluminador: frente no Branco do show e fundo em Fundo suave ou Fundo forte, os três ajustados em Show de hoje, no topo do painel. Cenas 'Tudo...' pintam o palco inteiro.\",\"cenas\":[{\"nome\":\"Entrada · frente acesa, fundo roxo\",\"Frente\":{\"m\":\"show\"},\"Fundo\":{\"m\":\"hsi\",\"h\":270,\"s\":100,\"b\":35,\"f\":\"s\"},\"p\":{\"Entrada do show\":[null,null,0]},\"k\":1},{\"nome\":\"Entrada · frente acesa, fundo azul-noite\",\"Frente\":{\"m\":\"show\"},\"Fundo\":{\"m\":\"hsi\",\"h\":230,\"s\":100,\"b\":30,\"f\":\"s\"},\"p\":{\"Entrada do show\":[null,null,1]}},{\"nome\":\"Fala entre músicas\",\"Frente\":{\"m\":\"show\"},\"Fundo\":{\"m\":\"cct\",\"k\":2800,\"b\":0},\"k\":2},{\"nome\":\"Balada · fundo âmbar\",\"Frente\":{\"m\":\"show\"},\"Fundo\":{\"m\":\"hsi\",\"h\":32,\"s\":100,\"b\":40,\"f\":\"s\"},\"p\":{\"Balada\":[null,null,0]},\"k\":3},{\"nome\":\"Balada · fundo vinho\",\"Frente\":{\"m\":\"show\"},\"Fundo\":{\"m\":\"hsi\",\"h\":340,\"s\":100,\"b\":35,\"f\":\"s\"},\"p\":{\"Balada\":[null,null,1]}},{\"nome\":\"Balada · fundo azul suave\",\"Frente\":{\"m\":\"show\"},\"Fundo\":{\"m\":\"hsi\",\"h\":215,\"s\":85,\"b\":35,\"f\":\"s\"},\"p\":{\"Balada\":[null,null,2]},\"k\":5},{\"nome\":\"Balada · fundo âmbar quente\",\"Frente\":{\"m\":\"show\"},\"Fundo\":{\"m\":\"hsi\",\"h\":22,\"s\":100,\"b\":45,\"f\":\"s\"},\"p\":{\"Balada\":[null,null,3]}},{\"nome\":\"Rock · fundo vermelho\",\"Frente\":{\"m\":\"show\"},\"Fundo\":{\"m\":\"hsi\",\"h\":0,\"s\":100,\"b\":70,\"f\":\"f\"},\"p\":{\"Rock\":[null,null,0]},\"k\":4},{\"nome\":\"Rock · fundo laranja\",\"Frente\":{\"m\":\"show\"},\"Fundo\":{\"m\":\"hsi\",\"h\":22,\"s\":100,\"b\":70,\"f\":\"f\"},\"p\":{\"Rock\":[null,null,1]}},{\"nome\":\"Rock · fundo branco frio\",\"Frente\":{\"m\":\"show\"},\"Fundo\":{\"m\":\"cct\",\"k\":6500,\"b\":60,\"f\":\"f\"},\"p\":{\"Rock\":[null,null,2]}},{\"nome\":\"Rock · fundo magenta\",\"Frente\":{\"m\":\"show\"},\"Fundo\":{\"m\":\"hsi\",\"h\":315,\"s\":100,\"b\":70,\"f\":\"f\"},\"p\":{\"Rock\":[null,null,3]}},{\"nome\":\"Pop · fundo ciano\",\"Frente\":{\"m\":\"show\"},\"Fundo\":{\"m\":\"hsi\",\"h\":185,\"s\":100,\"b\":60,\"f\":\"f\"},\"p\":{\"Pop colorido\":[null,null,0]},\"k\":6},{\"nome\":\"Pop · fundo rosa\",\"Frente\":{\"m\":\"show\"},\"Fundo\":{\"m\":\"hsi\",\"h\":320,\"s\":90,\"b\":60,\"f\":\"f\"},\"p\":{\"Pop colorido\":[null,null,1]}},{\"nome\":\"Pop · fundo verde-limão\",\"Frente\":{\"m\":\"show\"},\"Fundo\":{\"m\":\"hsi\",\"h\":95,\"s\":100,\"b\":60,\"f\":\"f\"},\"p\":{\"Pop colorido\":[null,null,2]}},{\"nome\":\"Pop · fundo amarelo\",\"Frente\":{\"m\":\"show\"},\"Fundo\":{\"m\":\"hsi\",\"h\":50,\"s\":100,\"b\":60,\"f\":\"f\"},\"p\":{\"Pop colorido\":[null,null,3]}},{\"nome\":\"Pop · fundo roxo\",\"Frente\":{\"m\":\"show\"},\"Fundo\":{\"m\":\"hsi\",\"h\":275,\"s\":100,\"b\":60,\"f\":\"f\"},\"p\":{\"Pop colorido\":[null,null,4]}},{\"nome\":\"Tudo vermelho (clímax)\",\"Frente\":{\"m\":\"hsi\",\"h\":0,\"s\":100,\"b\":60},\"Fundo\":{\"m\":\"hsi\",\"h\":0,\"s\":100,\"b\":80,\"f\":\"f\"},\"k\":7},{\"nome\":\"Tudo azul (momento íntimo)\",\"Frente\":{\"m\":\"hsi\",\"h\":230,\"s\":100,\"b\":25},\"Fundo\":{\"m\":\"hsi\",\"h\":230,\"s\":100,\"b\":45,\"f\":\"s\"},\"k\":8},{\"nome\":\"Fim de música · tudo forte\",\"Frente\":{\"m\":\"cct\",\"k\":4500,\"b\":60},\"Fundo\":{\"m\":\"hsi\",\"h\":30,\"s\":100,\"b\":80,\"f\":\"f\"},\"k\":9},{\"nome\":\"Agradecimento · branco geral\",\"Frente\":{\"m\":\"cct\",\"k\":3200,\"b\":40},\"Fundo\":{\"m\":\"cct\",\"k\":3200,\"b\":40},\"k\":0}],\"playlists\":[{\"nome\":\"Entrada do show\",\"e\":30,\"r\":25,\"o\":\"seq\"},{\"nome\":\"Balada\",\"e\":25,\"r\":15,\"o\":\"seq\"},{\"nome\":\"Rock\",\"e\":4,\"r\":1,\"o\":\"emb\"},{\"nome\":\"Pop colorido\",\"e\":6,\"r\":2,\"o\":\"emb\"}]}";
 function abreImporte(d,titulo,origem){importe=d;$('dimpt').textContent=titulo;
   $('dimpd').textContent=`${origem} tem ${d.cenas.length} cenas e ${d.pls.length} playlists`+(d.cores.length?` e ${d.cores.length} cores`:'')+'. Os nomes e grupos das luzes deste aparelho não mudam.';
   $('cfg').close();$('dimp').showModal()}
